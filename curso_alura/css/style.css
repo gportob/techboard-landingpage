@@ -1,0 +1,125 @@
+/* Estilo Padrão - MODO ESCURO */
+body {
+    background-color: #0E1014; /* Fundo Escuro */
+    /* Garante uma transição suave de cor se quiser um efeito mais legal */
+    transition: background-color 0.3s ease; 
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    padding: 75px 0 60px 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+/* Oculta os itens que são do modo claro por padrão */
+#logo-light, 
+#dark-mode-toggle {
+    display: none;
+}
+
+/* Garante que os itens do modo escuro apareçam por padrão */
+#logo-dark, 
+#light-mode-toggle {
+    display: block; /* Ou outro valor como 'inline-block' dependendo de como você quer que eles se comportem */
+    cursor: pointer;
+}
+
+/* Estilo para o MODO CLARO - Quando a classe 'light-mode' está no body */
+.light-mode {
+    background-color: white; /* Fundo Claro */
+}
+
+/* No MODO CLARO, mostre a logo escura e o botão para voltar ao escuro */
+.light-mode #logo-light,
+.light-mode #dark-mode-toggle {
+    display: block;
+    cursor: pointer;
+    color: #232323;
+}
+
+/* No MODO CLARO, esconda a logo clara e o botão para ir ao claro (que já está ativo) */
+.light-mode #logo-dark,
+.light-mode #light-mode-toggle {
+    display: none;
+}
+
+main h1 {
+    color: #9747FF;
+    font-family: "Unbounded", sans-serif;
+    text-align: center;
+    margin: 0;
+    font-size: 64px;
+}
+main h1 span {
+    color: white;
+}
+
+main p {
+    color: white;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+    font-size: 24px;
+    margin-top: 24px;
+}
+
+main button {
+    background-color: #9747FF;
+    color: white;
+    border: none;
+    border-radius: 5rem;
+    padding: 24px 48px;
+    font-size: 24px;
+    cursor: pointer;
+    font-family: "poppins", sans-serif;
+    font-weight: 600;
+    display: flex;
+    margin: 64px auto;
+}
+
+button:hover {
+    background-color: #8233E8;
+}
+
+main img {
+    display: block;
+    margin: 0 auto;
+    margin-top: 40px;
+}
+
+.img_app_mobile {
+    display: none;
+}
+
+@media (max-width: 990px) {
+    .img_app_desktop {
+        display: none;
+    }
+    .img_app_mobile {
+        display: block;
+    }
+    
+}
+
+@media (max-width: 790px) {
+    header {
+        padding-top: 32px;
+        padding-bottom: 60px;
+    }
+    main {
+        margin: 0 10px;
+    }
+    main h1 {
+        font-size: 40px;
+    }
+    main p {
+        font-size: 20px;
+    }
+    main button {
+        font-size: 20px;
+        padding: 24px;
+        margin: 40px auto;
+    }
+}
